@@ -6,7 +6,7 @@ var daraja=+prompt("Sonnig darajasini kiriting")
 while(isNaN(daraja) || daraja==0){
     daraja=+prompt("Notog'ri kiritingiz,darajani boshqatan kiriting")
 }
-console.log(`javob: ${son**daraja}`)
+alert(`javob: ${son**daraja}`)
 
 
 
